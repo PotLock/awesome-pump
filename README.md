@@ -132,3 +132,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [GitHub Repository](https://github.com/PotLock/awesome-pump)
 - [Live Website](https://awesomepump.fun)
 - [Report Issues](https://github.com/PotLock/awesome-pump/issues)
+- [HostDeFi](https://hostdefi.com/scan) - Free A+–F token-safety scanner across Solana and 8 EVM chains (mint/freeze authority, liquidity depth, holder concentration). Keyless REST API.
