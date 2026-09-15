@@ -107,7 +107,7 @@
     "profileImage": "https://hostdefi.com/logo512.png",
     "tags": ["security", "scanner", "analytics", "defi", "trading"],
     "blockchain": ["Multi-chain", "Solana", "Base", "Ethereum"],
-    "relation": "Free pre-trade token-safety grades (mint/freeze authority, liquidity depth, holder concentration) across Solana and 8 EVM chains — no signup"
+    "relation": "Free pre-trade token-safety grades (mint/freeze authority, liquidity depth, holder concentration) across Solana and 7 EVM chains — no signup"
   }
 ]
 
