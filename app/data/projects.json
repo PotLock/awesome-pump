@@ -686,5 +686,28 @@
     "contractAddress": null,
     "relation": "",
     "active": true
+  },
+  {
+      "name": "APEX Solana PumpSwap Launcher",
+      "twitter": "suntzuson",
+      "description": "The first non-private toolkit offering the public the same class of tools top PumpSwap coin gainers use to launch; a self-hosted PumpSwap/Pump.fun launch and trade terminal. Now available to the public; free to use, with a small price (~3 SOL) to download and run locally, or tiny fees to test.",
+      "url": "https://apexlauncher.fun",
+      "chatLink": "",
+      "profileImage": "",
+      "tags": [
+            "launchpad",
+            "trading",
+            "dev-tooling",
+            "pump-swap"
+      ],
+      "blockchain": [
+            "Solana"
+      ],
+      "tvl": "",
+      "github": "https://github.com/blinkenstephanie/apex-solana-pumpswap-launcher",
+      "contractAddress": null,
+      "relation": "Self-hosted alternative to expensive or inefficient hosted Pump.fun launch stacks, focused on PumpSwap.",
+      "active": true
   }
+  
 ]
