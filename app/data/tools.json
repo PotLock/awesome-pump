@@ -97,6 +97,17 @@
     "tags": ["telegram", "bot", "trading", "buybot", "tools", "charts", "defi"],
     "blockchain": "NEAR",
     "relation": "Trade meme.cooking tokens or create your own meme, set up buybot for meme.cooking"
+  },
+  {
+    "name": "Hood Hunt",
+    "twitter": "ceosvex",
+    "description": "Solana wallet screener that ranks memecoin wallets, KOLs and devs by a copy test after fees",
+    "url": "https://hoodhunt.lol",
+    "chatLink": "https://t.me/hoodhuntbot",
+    "profileImage": "https://hoodhunt.lol/brand/icon-512.png",
+    "tags": ["analytics", "tools", "solana"],
+    "blockchain": "Solana",
+    "relation": "Ranks wallets and devs trading pump.fun and other Solana launchpad coins, so traders know who to copy and which devs to snipe"
   }
 ]
 
